@@ -1,0 +1,6 @@
+1. Adım Masaüstüne Erdem_Python isimli bir klasör oluştur
+2. Adım bu klasörün içine uygulamalar diye başka bir klasör daha oluştur
+uygulamalar klasörünün içine dosya1.txt ve dosya2.txt isimli dosyalar oluştur
+dosya1.txt ye Erdem Gencer yazdır.
+dosya1.txt nin içine önceki verileri silmeden Eymen Gencer verisini de ekle
+dosya2.txt dosyasını sil
